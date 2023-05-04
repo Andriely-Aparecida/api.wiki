@@ -1,0 +1,4 @@
+Trata-se de uma aplicação sobre maquiagem, onde o usuário poderá ter acesso a uma grande variedade de produtos de beleza. Essa aplicação será através da apiMakeup, que farará com que o usuário consiga achar os produtos que quiser de forma, fácil, rápida e segura.
+  Ao entrar na aplicação, o usuário fará seu login e será direcionado para a página inicial do app. Na página inicial ele encontrará as categorias dos produtos com os seus respectivos nomes. Para ver mais opções de cada produto, basta o usuário clicar na categoria do produto que ele quer. Após isso, o usuário será direcionado para a tela com uma variedade do produto escolhido, mostrado o preço, nome e detalhes sobre o produto.
+  Além disso a aplicação dará ao usuário a opção de salvar ou “adicionar ao carrinho” o produto que ele quiser e na quantidade que ele preferir.
+
